@@ -10,7 +10,7 @@ Tout est dans le nom :: cette fonction affiche une notilication windows (tester 
 Résultat:   >Afficher-Notification-Windows -Titre "une notification" -Message "une notification"
 > Result:   >Afficher-Notification-Windows -Titre "une notification" -Message "une notification"
 
-                       ![](https://image.ibb.co/cmxrHc/notif.png)
+![](https://image.ibb.co/cmxrHc/notif.png)
 
 ***
 ## Envoyer_mail.ps1
@@ -20,4 +20,4 @@ Pour cette fonction une configuration supplémentaire est nécessaire.Il faut pe
 Résultat :>envoyer_mail -adresse_email ****@gmail.com  -mot_de_passe ****-serveur_smtp smtp.gmail.com -envoyer_mail TEST -text_mail envoyer_mail 
 > Result :>envoyer_mail -adresse_email ****@gmail.com  -mot_de_passe ****-serveur_smtp smtp.gmail.com -envoyer_mail TEST -text_mail envoyer_mail 
 
-                        ![](https://image.ibb.co/cz92qx/notif.png)
+![](https://image.ibb.co/cz92qx/notif.png)

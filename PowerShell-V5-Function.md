@@ -1,5 +1,5 @@
 # PowerShell-V5-Function
-je partage ces fonctions utiles car j'ai passé un  certain temps a les trouver.
+je partage ces fonctions utiles car j'ai passé un  certain temps à les trouver.
 > I share these useful features because I spent some time finding them
 
 ***

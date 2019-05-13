@@ -21,3 +21,7 @@ Résultat :>envoyer_mail -adresse_email ****@gmail.com  -mot_de_passe ****-serve
 > Result :>envoyer_mail -adresse_email ****@gmail.com  -mot_de_passe ****-serveur_smtp smtp.gmail.com -envoyer_mail TEST -text_mail envoyer_mail 
 
 ![](https://image.ibb.co/cz92qx/notif.png)
+
+## Exercice 1.ps1
+## Exervice 2.ps1
+
